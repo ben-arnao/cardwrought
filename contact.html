@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Cardwrought</title>
+  <meta name="description" content="Send feedback, bug reports or support requests for Cardwrought.">
+  <meta name="theme-color" content="#343037">
+  <link rel="icon" type="image/png" href="assets/cardwrought-128.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="assets/cardwrought-128.png" alt="" width="40" height="40"><span>Cardwrought</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#roadmap">Roadmap</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="wrap">
+      <h1>Contact</h1>
+      <p class="updated">Bug reports, balance feedback, support and privacy requests.</p>
+      <div class="card">
+        <p>Messages sent here go into the same support queue as the in-game Contact button. If you are reporting a bug in a specific battle, include the Battle ID shown in game (tap the battle name) and your player ID if you have it.</p>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" maxlength="4000" required placeholder="What happened? What did you expect?"></textarea>
+
+          <label for="replyEmail">Reply email (optional)</label>
+          <input id="replyEmail" name="replyEmail" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com">
+
+          <label for="battleId">Battle ID (optional)</label>
+          <input id="battleId" name="battleId" type="text" maxlength="64" placeholder="B-4H7P-2WXK">
+
+          <button class="button" type="submit" id="send-button">Send message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="hint">This form sends your message to the Cardwrought backend support queue on Google Cloud. See the <a href="privacy.html">Privacy Policy</a> for how support data is handled.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Cardwrought.</p>
+      <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var API = "https://deckbound-prod-api-1066307642553.us-east1.run.app";
+      var form = document.getElementById("contact-form");
+      var status = document.getElementById("form-status");
+      var button = document.getElementById("send-button");
+      function setStatus(text, isError) {
+        status.textContent = text;
+        status.className = "form-status" + (isError ? " error" : "");
+      }
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var message = form.message.value.trim();
+        var replyEmail = form.replyEmail.value.trim();
+        if (!message) {
+          setStatus("Write a message first.", true);
+          return;
+        }
+        if (replyEmail && (replyEmail.indexOf("@") <= 0 || replyEmail.indexOf(".") < 0)) {
+          setStatus("Enter a valid email address (or leave it blank).", true);
+          return;
+        }
+        var payload = {
+          message: message,
+          replyEmail: replyEmail,
+          battleId: form.battleId.value.trim(),
+          appVersion: "web",
+          platform: "Web",
+          diagnostics: { source: "website" }
+        };
+        button.disabled = true;
+        setStatus("Sending…", false);
+        fetch(API + "/v1/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (body) {
+            return { ok: res.ok, body: body };
+          });
+        }).then(function (result) {
+          button.disabled = false;
+          if (!result.ok) {
+            setStatus((result.body && result.body.errors && result.body.errors.join(" ")) || "Could not send the message. Please try again.", true);
+            return;
+          }
+          setStatus("Sent — thanks! Your ticket is " + (result.body.ticketId || "queued") + ".", false);
+          form.reset();
+        }).catch(function () {
+          button.disabled = false;
+          setStatus("Could not reach the server. Check your connection and try again.", true);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
