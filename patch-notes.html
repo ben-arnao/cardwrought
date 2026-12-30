@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patch Notes - Cardwrought</title>
+  <meta name="description" content="Cardwrought patch notes: balance changes, new content and interface updates, newest first.">
+  <meta name="theme-color" content="#343037">
+  <link rel="icon" type="image/png" href="assets/cardwrought-128.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Cardwrought home">
+        <img src="assets/cardwrought-128.png" alt="" width="40" height="40">
+        <span>Cardwrought</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="index.html#vision">Vision</a>
+        <a href="index.html#roadmap">Roadmap</a>
+        <a href="patch-notes.html" aria-current="page">Patch Notes</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page patch-page">
+    <div class="wrap">
+      <h1>Patch Notes</h1>
+      <p class="updated">Every Cardwrought update, newest first - the same notes built into the game (Home &rsaquo; Patch Notes) so they work offline. <span id="patch-total">9 updates</span>.</p>
+      <div class="patch-toolbar">
+        <label class="patch-search-wrap">
+          <span class="patch-sr-only">Search patch notes</span>
+          <input id="patch-search" type="search" placeholder="Search updates..." autocomplete="off">
+        </label>
+        <select id="patch-version" aria-label="Filter by version">
+          <option value="">All versions</option>
+          <option value="0.1.1">v0.1.1</option>
+        </select>
+        <button type="button" class="button ghost patch-toggle-all" id="patch-toggle-all">Expand all</button>
+      </div>
+      <p class="patch-count" id="patch-count" aria-live="polite"></p>
+      <div class="patch-archive" id="patch-archive">
+        <details class="patch-entry" id="v0-1-1-2026-12-29-rank-page-recent-battles-and-clean-icons" data-version="0.1.1" open>
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-29</span>
+            <h2 class="patch-title">Rank page, recent battles &amp; clean icons</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>Home: the rank badge is larger and sits lower under your credits; tapping it opens a clean full-screen rank page with your rank and percentile at the top, every rank in a 2x3 grid with Legend on the bottom row, percentile ranges under each rank and the daily refresh note.</li>
+            <li>Borderless icons (Codex, Undo, etc.) no longer flash a button border when tapped - the icon simply shifts colour.</li>
+            <li>Battle ID moved from the in-battle battle details to Recent Battles: tap the ID on any recent battle to copy it.</li>
+            <li>Home: owner accounts get an Admin / User mode switch - Admin has no limits and everything unlocked; User plays exactly like a regular player (locked items, locked-only boxes, daily seed rerolls and tries).</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-29-patch-notes-now-easier-to-browse" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-29</span>
+            <h2 class="patch-title">Patch notes, now easier to browse</h2>
+            <span class="patch-entry-count">2 changes</span>
+          </summary>
+          <ul>
+            <li>Older updates start collapsed in the Patch Notes list - tap an update to expand or collapse it.</li>
+            <li>The full patch notes archive is now on the Cardwrought website and always matches the notes in the game.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-29-home-battle-select-and-ranks-polish" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-29</span>
+            <h2 class="patch-title">Home, battle select &amp; ranks polish</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>Home: a finished-or-in-progress battle now collapses into one line - &quot;Resume battle in progress... &lt;battle&gt;&quot; with the battle name colour-graded by difficulty.</li>
+            <li>Choose Battle: cleared battles stay in the list with a check mark next to the name and a faded Play button (still playable).</li>
+            <li>Choose Battle: the Codex icon is gone - tap an enemy, then an ability, to see its details; tap outside to step back one layer at a time.</li>
+            <li>Ranks: new Iron tier below Bronze (Iron 0-25, Bronze 25-50, Silver 50-75, ...) and weighted completion now counts fewer attempts for more credit.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-29-combat-and-interface-polish" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-29</span>
+            <h2 class="patch-title">Combat &amp; interface polish</h2>
+            <span class="patch-entry-count">5 changes</span>
+          </summary>
+          <ul>
+            <li>Cards that give Block now resolve as a single Block gain (Reinforce, Repeater, Final Stance, Cadence Guard, Steadfast) so Shield Power, Overload and Reinforcing Core count each play once.</li>
+            <li>A lethal incoming turn now shows a pulsing red border around the hero health bar.</li>
+            <li>Turn counter moved under the battle name; cards whose condition is active keep their ready frame.</li>
+            <li>Tap an enemy intent to jump straight to that ability in the Codex.</li>
+            <li>Credits and the Store live on the Home screen only.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-29-balance-pass-corrosion-burst-and-fortress-wall" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-29</span>
+            <h2 class="patch-title">Balance pass: Corrosion burst &amp; Fortress Wall</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>Venom Dart applies 2 Corrosion (was 3); Cinder Storm applies 3 Corrosion (was 4); Corrosion Catalyst costs 2 Energy.</li>
+            <li>Fortress Wall: 24 Block and 8 Spikes (was 30 Block and 10 Spikes).</li>
+            <li>Hex Ward, Pain Engine, Blood Draw, Overmend and Triage Core tuned.</li>
+            <li>Stun drawback cards reworked; featured battle difficulty estimates refreshed.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-28-new-cards-relics-and-enemy-abilities" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-28</span>
+            <h2 class="patch-title">New cards, relics and enemy abilities</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>New cards: Blood Draw, Overmend, Wild Swing rework and more.</li>
+            <li>New relic: Triage Core (every 3rd heal is 50% stronger; low-HP heal draws a card and grants Energy).</li>
+            <li>New statuses: Stun Resist and next-turn locks.</li>
+            <li>Loadouts: delete a loadout with the trash button, ready loadouts start with the checklist collapsed.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-28-battle-curve-and-balance" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-28</span>
+            <h2 class="patch-title">Battle curve &amp; balance</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>24 featured battles spread from 10% down to 0.01% random-play win rate, with a wider enemy HP curve.</li>
+            <li>Discard cards trimmed (Fresh Hand, Spite, Scrap Toss, Top Deck, Recycle).</li>
+            <li>Strong relics and cards nudged: Reckoning, Echo Forge, Ambush, Regeneration Matrix, Soul Ward, Titan Heart.</li>
+            <li>Self-damage cards buffed: Pain Engine, Blood Offering, Blood Draw, Vengeance, Blood Aegis, Blood Price, Overcharge, Blood Recall, Reckless Surge.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-28-loadouts-and-codex" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-28</span>
+            <h2 class="patch-title">Loadouts &amp; Codex</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>Save up to 10 loadouts from one dropdown bar; the Loadouts screen opens faster.</li>
+            <li>Choose Battle has the full Codex: statuses, keywords, card types, status cards and enemy abilities.</li>
+            <li>Reflect unified into one rule (reflects a share of damage taken); new Parry and Riposte cards.</li>
+            <li>Enemy abilities simplified: Wither, Party Shield, Charged Blast and Fading Slam.</li>
+          </ul>
+        </details>
+        <details class="patch-entry" id="v0-1-1-2026-12-27-code-sharing-and-new-mechanics" data-version="0.1.1">
+          <summary class="patch-summary">
+            <span class="patch-meta">v0.1.1 &middot; 2026-12-27</span>
+            <h2 class="patch-title">Code sharing &amp; new mechanics</h2>
+            <span class="patch-entry-count">4 changes</span>
+          </summary>
+          <ul>
+            <li>Import and export loadout codes (DB1-...) from the Loadouts screen.</li>
+            <li>New content: Ash Engine, Cinder Pact, Cadence and Commit cards, Null Flask, Scrap Furnace.</li>
+            <li>New enemy counterplay abilities and a Multi-hit card theme.</li>
+            <li>Retain and Sustain cards expanded; battle difficulty curve stretched to 0.01%.</li>
+          </ul>
+        </details>
+      </div>
+      <p class="patch-empty" id="patch-empty" hidden>No updates match your filter.</p>
+      <p class="patch-back"><a class="button ghost" href="index.html">Back to Cardwrought</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Cardwrought. Android build in development.</p>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html">Delete account</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var search = document.getElementById("patch-search");
+      var version = document.getElementById("patch-version");
+      var countEl = document.getElementById("patch-count");
+      var emptyEl = document.getElementById("patch-empty");
+      var toggleAll = document.getElementById("patch-toggle-all");
+      var entries = Array.prototype.slice.call(document.querySelectorAll(".patch-entry"));
+      entries.forEach(function (entry) { entry.dataset.searchText = entry.textContent.toLowerCase(); });
+      var hasFilter = function () { return !!(search.value.trim() || version.value); };
+      function applyFilters() {
+        var query = search.value.trim().toLowerCase();
+        var chosen = version.value;
+        var shown = 0;
+        entries.forEach(function (entry) {
+          var match = (!chosen || entry.dataset.version === chosen) && (!query || entry.dataset.searchText.indexOf(query) !== -1);
+          entry.hidden = !match;
+          if (match) {
+            shown++;
+            if (hasFilter()) entry.open = true;
+          } else {
+            entry.open = false;
+          }
+        });
+        emptyEl.hidden = shown !== 0;
+        countEl.textContent = hasFilter() ? "Showing " + shown + " of " + entries.length + " updates" : "";
+        toggleAll.hidden = shown === 0;
+        if (!hasFilter()) entries.forEach(function (entry, i) { entry.open = i === 0; });
+      }
+      search.addEventListener("input", applyFilters);
+      version.addEventListener("change", applyFilters);
+      toggleAll.addEventListener("click", function () {
+        var anyClosed = entries.some(function (entry) { return !entry.hidden && !entry.open; });
+        entries.forEach(function (entry) { if (!entry.hidden) entry.open = anyClosed; });
+        toggleAll.textContent = anyClosed ? "Collapse all" : "Expand all";
+      });
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
