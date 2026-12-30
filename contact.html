@@ -6,6 +6,7 @@
   <title>Contact — Cardwrought</title>
   <meta name="description" content="Send feedback, bug reports or support requests for Cardwrought.">
   <meta name="theme-color" content="#343037">
+  <meta name="cardwrought-api-base" content="https://deckbound-prod-api-1066307642553.us-east1.run.app" data-site-fact-attr="content" data-site-fact="contactApiUrl">
   <link rel="icon" type="image/png" href="assets/cardwrought-128.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,7 +15,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><img src="assets/cardwrought-128.png" alt="" width="40" height="40"><span>Cardwrought</span></a>
       <nav class="nav" aria-label="Main">
-        <a href="index.html#about">About</a>
+        <a href="index.html#vision">About</a>
         <a href="index.html#roadmap">Roadmap</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -54,7 +55,7 @@
 
   <script>
     (function () {
-      var API = "https://deckbound-prod-api-1066307642553.us-east1.run.app";
+      var API = document.querySelector('meta[name="cardwrought-api-base"]').content;
       var form = document.getElementById("contact-form");
       var status = document.getElementById("form-status");
       var button = document.getElementById("send-button");
