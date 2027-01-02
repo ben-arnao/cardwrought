@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cardwrought — a living roguelike deckbuilder</title>
-  <meta name="description" content="Cardwrought is a living roguelike deckbuilder for Android: scout each fight, build a loadout to counter it, and master battles one at a time.">
+  <meta name="description" content="Cardwrought is a living roguelike deckbuilder for Android. Collect cards, relics, potions and hero abilities, build a loadout, and take on a game that only gets deeper.">
   <meta name="theme-color" content="#343037">
   <link rel="icon" type="image/png" href="assets/cardwrought-128.png">
   <link rel="stylesheet" href="styles.css">
@@ -19,7 +19,6 @@
       <nav class="nav" aria-label="Main">
         <a href="#vision">Why Cardwrought</a>
         <a href="#screenshots">Screenshots</a>
-        <a href="#roadmap">Roadmap</a>
         <a href="#patch-notes">Patch Notes</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -44,28 +43,27 @@
       </div>
     </section>
 
-    <!-- USER-INPUT (2027-01-01, chat): the homepage main sales pitch is 3 short hard hitters right
-         after the hero ("No run. Just the fight." / "The enemy shows its hand." / "Everyone gets
-         the same fight.") — single battles, full information + tailored counterplay + undo, and a
-         fair living game (fixed seeds, skill ranks, no pay-to-win, endless combos, fresh battles,
-         constant balance). Keep them distinct from promises/roadmap and free of content counts
-         (homepage copy rule: AGENTS.md / slay-website). -->
+    <!-- USER-INPUT (2027-01-02, chat): homepage copy stays at the philosophy / developer-goals level —
+         no specific values or implementation details (subject to change); articulate the bigger
+         picture in our own voice instead of echoing the owner's wording: Cardwrought as an evergreen
+         game whose value compounds — everything earned stays, no card is left behind, and there is
+         always another answer to find. Keep concepts distinct across sections and count-free. -->
     <section id="vision" class="section alt">
       <div class="wrap">
         <h2>Why Cardwrought?</h2>
-        <p class="section-lead">The short version.</p>
+        <p class="section-lead">Most card games are built to be replaced. Cardwrought is built to be kept.</p>
         <div class="cards three">
           <article class="card">
-            <h3>No run. Just the fight.</h3>
-            <p>Every battle is its own complete puzzle. When a fight goes wrong, you replay the fight — not the whole game.</p>
+            <h3>Everything you earn stays.</h3>
+            <p>Every unlock, every trick you learn, every favorite combo — it all stays part of the game. No resets, no rotations, no sequel asking you to start over.</p>
           </article>
           <article class="card">
-            <h3>The enemy shows its hand.</h3>
-            <p>Enemy abilities, exact action odds and live intents are all on the table. Tailor your loadout to counter the fight — undo is built in.</p>
+            <h3>No card gathers dust.</h3>
+            <p>Every release joins the same card pool and stays there. We keep tuning and reworking the whole library — old favorites included — so the cards you love never stop being worth playing.</p>
           </article>
           <article class="card">
-            <h3>Everyone gets the same fight.</h3>
-            <p>Same enemies, same odds, same rules for every player. Ranks reward skill, not spending — and endless combos, fresh battles and constant balance updates keep it growing.</p>
+            <h3>Always another answer.</h3>
+            <p>New cards, new battles and surprising combinations keep arriving, and the balance never sits still. There’s always another answer to find — and something new to chase.</p>
           </article>
         </div>
       </div>
@@ -82,22 +80,23 @@
           </figure>
           <figure class="shot">
             <img src="assets/screenshots/choose-battle.png" alt="Choose Battle screen listing featured battles with win rates, enemy icons and credit rewards" loading="lazy" width="430" height="918">
-            <figcaption>Choose Battle — featured fights with live win rates and rewards.</figcaption>
+            <figcaption>Choose Battle — pick your next fight.</figcaption>
           </figure>
           <figure class="shot">
             <img src="assets/screenshots/combat.png" alt="Combat screen with cards in hand, energy, potions, hero health and enemies showing their intents" loading="lazy" width="430" height="918">
-            <figcaption>Combat — read intents, chain cards and spend potions wisely.</figcaption>
+            <figcaption>Combat — read the fight and play your hand.</figcaption>
           </figure>
           <figure class="shot">
             <img src="assets/screenshots/loadouts.png" alt="Loadout screen with hero icon and hero ability choices" loading="lazy" width="430" height="918">
-            <figcaption>Loadouts — tune your deck, relics, potions and hero ability.</figcaption>
+            <figcaption>Loadouts — build and tune your loadout.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- USER-INPUT (2027-01-01, chat): homepage must not advertise content counts or repeat the
-         same idea across sections; rarity/power transparency is stated once in the rarity card. -->
+    <!-- USER-INPUT (2027-01-01, chat; refined 2027-01-02): homepage must not advertise content counts,
+         specific values or implementation details (subject to change) and must not repeat the same
+         idea across sections; rarity/power transparency is stated once, without fixed numbers. -->
     <section id="promises" class="section alt">
       <div class="wrap">
         <h2>What we’re building</h2>
@@ -105,17 +104,16 @@
         <div class="cards two">
           <article class="card">
             <h3>Rarity and power, plainly</h3>
-            <p>Power comes only from random card, relic, potion and hero-ability unlocks and Store rolls, weighted by rarity — there is no separate strength grind. We’re upfront about the odds: <span data-site-fact="rarityTiersWord">Five</span> rarity tiers today, each aimed at being 3–5× rarer than the tier before. That’s our honest estimate right now: subject to change, but we don’t plan on straying far from it.</p>
-            <p>Every roll grants an item — no dust, no filler currency. Store odds are calculated from your remaining unlock pool, and loadout rarity minimums keep lower tiers useful forever.</p>
+            <p>Power comes from unlocking and rolling items by rarity — not from a separate strength grind. We’re upfront about the odds: every roll gives you an item, not filler currency, and lower rarities stay useful forever. Those details will evolve as the game grows.</p>
           </article>
           <article class="card">
-            <h3>Rebalances that respect your collection</h3>
-            <p>Balance changes are part of a living game. If an item you own is lowered in rarity, you’ll be able to exchange it for a free roll targeted at its former rarity.</p>
+            <h3>Changes never cost you</h3>
+            <p>When the game changes, what you already own still matters. If an update lowers the value of something in your collection, we’ll make it right.</p>
           </article>
           <article class="card">
-            <h3>Honest pricing</h3>
-            <p>Cardwrought is free to play. Optional credit purchases are planned, but with limits: weekly credit spending caps aim for paying players to get about <strong>twice as many rolls</strong> as active non-spending players — not unlimited advantage. Progress lives on your account — cheating or botting forfeits it.</p>
-            <p>Meaningful progress will never require spending. Trust is earned through actions — hold us to it.</p>
+            <h3>Honest pricing, fair play</h3>
+            <p>Cardwrought is free to play. Optional purchases will never buy power or unlimited advantage, and meaningful progress will never require spending.</p>
+            <p>Cheating or botting forfeits progress. Trust is earned through actions — hold us to it.</p>
           </article>
           <article class="card">
             <h3>Made with AI, owned by us</h3>
@@ -125,51 +123,19 @@
       </div>
     </section>
 
-    <section id="roadmap" class="section">
-      <div class="wrap">
-        <h2>Roadmap</h2>
-        <p class="section-lead">Long-term priorities. Timelines and mechanics may change as the game matures and player feedback comes in.</p>
-        <div class="timeline">
-          <div class="milestone">
-            <span class="tag now">Now</span>
-            <h3>Closed testing</h3>
-            <ul>
-              <li>Core battle loop, loadout builder and featured battles</li>
-              <li>Google Play Games sign-in and server-authoritative progress</li>
-              <li>Player-driven battle win rates and daily rank snapshots</li>
-              <li>Credits, Store boxes, unlocks, hero icons and clear bonuses</li>
-            </ul>
-          </div>
-          <div class="milestone">
-            <span class="tag next">Next</span>
-            <h3>Growing &amp; refining</h3>
-            <ul>
-              <li>New battles weekly, kept permanently, plus ongoing balance tuning</li>
-              <li>Community-driven difficulty and credit rewards</li>
-              <li>Replay-verified rewards and item rebalance exchanges</li>
-              <li>Expanded rankings and competitive leaderboards</li>
-            </ul>
-          </div>
-          <div class="milestone">
-            <span class="tag later">Later</span>
-            <h3>Seasons &amp; beyond</h3>
-            <ul>
-              <li>Roughly three-month seasons with historical recognition</li>
-              <li>Daily battle releases</li>
-              <li>A growing library of cards and items</li>
-              <li>Continuous quality-of-life improvements</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="patch-notes" class="section alt">
+    <section id="patch-notes" class="section">
       <div class="wrap">
         <h2>Recent Patch Notes</h2>
-        <p class="section-lead">The full, newest-first patch notes live in the game (Home → News) and on the <a href="patch-notes.html">patch notes page</a>. Recent highlights:</p>
+        <p class="section-lead">Cardwrought keeps moving. The full, newest-first patch notes live in the game (Home → News) and on the <a href="patch-notes.html">patch notes page</a>. Recent highlights:</p>
         <!-- PATCH_NOTES:START -->
         <div class="patch-grid">
+          <article class="card">
+            <p class="patch-meta">0.1.90 &middot; 2027-01-02</p>
+            <h3>What&#39;s new in 0.1.90</h3>
+            <ul>
+              <li>Unique border motif per rarity tier (legendary aura+wings) + electric-lime energy colour.</li>
+            </ul>
+          </article>
           <article class="card">
             <p class="patch-meta">0.1.89 &middot; 2027-01-02</p>
             <h3>What&#39;s new in 0.1.89</h3>
@@ -184,23 +150,16 @@
               <li>Curved concentric rarity border arcs replacing square corner brackets.</li>
             </ul>
           </article>
-          <article class="card">
-            <p class="patch-meta">0.1.87 &middot; 2027-01-02</p>
-            <h3>What&#39;s new in 0.1.87</h3>
-            <ul>
-              <li>Single-row hand below utility bar + fade whole utility bar on card select.</li>
-            </ul>
-          </article>
         </div>
         <p class="patch-more"><a class="button ghost" href="patch-notes.html">View all patch notes</a></p>
         <!-- PATCH_NOTES:END -->
       </div>
     </section>
 
-    <section class="section cta">
+    <section class="section alt cta">
       <div class="wrap center">
         <h2>Help shape Cardwrought</h2>
-        <p class="section-lead">Launch has growing pains — if something gets in the way of your fun, tell us. Send a ticket from the in-game Contact button or through the website form, and include the Battle ID if it’s about a specific fight.</p>
+        <p class="section-lead">Cardwrought is in active development — if something gets in the way of your fun, tell us. Send a ticket from the in-game Contact button or through the website form, and include the Battle ID if it’s about a specific fight.</p>
         <div class="hero-actions center-actions">
           <a class="button" href="contact.html">Contact the developer</a>
           <a class="button ghost" href="privacy.html">Privacy Policy</a>
