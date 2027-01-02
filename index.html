@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cardwrought — a living roguelike deckbuilder</title>
-  <meta name="description" content="Cardwrought is a living roguelike deckbuilder for Android: solve unique battle puzzles, discover powerful combos and master an ever-growing library.">
+  <meta name="description" content="Cardwrought is a living roguelike deckbuilder for Android: scout each fight, build a loadout to counter it, and master battles one at a time.">
   <meta name="theme-color" content="#343037">
   <link rel="icon" type="image/png" href="assets/cardwrought-128.png">
   <link rel="stylesheet" href="styles.css">
@@ -17,8 +17,8 @@
         <span>Cardwrought</span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="#vision">Why Cardwrought</a>
         <a href="#screenshots">Screenshots</a>
-        <a href="#vision">Vision</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#patch-notes">Patch Notes</a>
         <a href="contact.html">Contact</a>
@@ -32,7 +32,7 @@
         <div>
           <p class="eyebrow">Android · In development</p>
           <h1>Build the loadout.<br>Read the machine.<br>Break it.</h1>
-          <p class="lead">Cardwrought is a living roguelike deckbuilder built around individual battles. Draft cards, relics, potions and a hero ability into a loadout, then take on each procedurally generated fight.</p>
+          <p class="lead">Cardwrought is a living roguelike deckbuilder. Collect cards, relics, potions and hero abilities, build a loadout, and take it into battle.</p>
           <div class="hero-actions">
             <a class="button" href="#screenshots">See the game</a>
             <a class="button ghost" href="contact.html">Share feedback</a>
@@ -44,7 +44,34 @@
       </div>
     </section>
 
-    <section id="screenshots" class="section alt">
+    <!-- USER-INPUT (2027-01-01, chat): the homepage main sales pitch is 3 short hard hitters right
+         after the hero ("No run. Just the fight." / "The enemy shows its hand." / "Everyone gets
+         the same fight.") — single battles, full information + tailored counterplay + undo, and a
+         fair living game (fixed seeds, skill ranks, no pay-to-win, endless combos, fresh battles,
+         constant balance). Keep them distinct from promises/roadmap and free of content counts
+         (homepage copy rule: AGENTS.md / slay-website). -->
+    <section id="vision" class="section alt">
+      <div class="wrap">
+        <h2>Why Cardwrought?</h2>
+        <p class="section-lead">The short version.</p>
+        <div class="cards three">
+          <article class="card">
+            <h3>No run. Just the fight.</h3>
+            <p>Every battle is its own complete puzzle. When a fight goes wrong, you replay the fight — not the whole game.</p>
+          </article>
+          <article class="card">
+            <h3>The enemy shows its hand.</h3>
+            <p>Enemy abilities, exact action odds and live intents are all on the table. Tailor your loadout to counter the fight — undo is built in.</p>
+          </article>
+          <article class="card">
+            <h3>Everyone gets the same fight.</h3>
+            <p>Same enemies, same odds, same rules for every player. Ranks reward skill, not spending — and endless combos, fresh battles and constant balance updates keep it growing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
       <div class="wrap">
         <h2>The game right now</h2>
         <p class="section-lead">Real screenshots from the current Android build.</p>
@@ -65,27 +92,6 @@
             <img src="assets/screenshots/loadouts.png" alt="Loadout screen with hero icon and hero ability choices" loading="lazy" width="430" height="918">
             <figcaption>Loadouts — tune your deck, relics, potions and hero ability.</figcaption>
           </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="vision" class="section">
-      <div class="wrap">
-        <h2>What is Cardwrought?</h2>
-        <p class="section-lead">The depth of a deckbuilder, one battle at a time. Scout the fight, build for it, and adapt.</p>
-        <div class="cards three">
-          <article class="card">
-            <h3>Read the fight</h3>
-            <p>Every enemy intent is visible before you commit. Plan ahead and adapt.</p>
-          </article>
-          <article class="card">
-            <h3>Build for the battle</h3>
-            <p>Hard fights reward a tailored loadout and hard trade-offs.</p>
-          </article>
-          <article class="card">
-            <h3>Lose, learn, return</h3>
-            <p>No single build solves everything. Defeats should teach you something.</p>
-          </article>
         </div>
       </div>
     </section>
@@ -165,6 +171,15 @@
         <!-- PATCH_NOTES:START -->
         <div class="patch-grid">
           <article class="card">
+            <p class="patch-meta">0.1.79 &middot; 2027-01-02</p>
+            <h3>What&#39;s new in 0.1.79</h3>
+            <ul>
+              <li>Report a Bug button on the Victory and Defeat screens: describe what went wrong and send it straight from the battle - confirmed bug reports earn a one-time 10-credit reward.</li>
+              <li>Home News uses a single unread dot again: opening News marks every item as read.</li>
+              <li>Contact is simpler - no email or Battle ID fields needed, and support replies now appear in the app on your next launch.</li>
+            </ul>
+          </article>
+          <article class="card">
             <p class="patch-meta">0.1.78 &middot; 2027-01-02</p>
             <h3>What&#39;s new in 0.1.78</h3>
             <ul>
@@ -176,13 +191,6 @@
             <h3>What&#39;s new in 0.1.77</h3>
             <ul>
               <li>Home credits below title, square-diamond rank badges, centred rank badge + calibrating state.</li>
-            </ul>
-          </article>
-          <article class="card">
-            <p class="patch-meta">0.1.76 &middot; 2027-01-02</p>
-            <h3>What&#39;s new in 0.1.76</h3>
-            <ul>
-              <li>Balance and stability improvements.</li>
             </ul>
           </article>
         </div>
